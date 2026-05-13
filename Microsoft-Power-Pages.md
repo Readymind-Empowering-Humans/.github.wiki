@@ -178,4 +178,4 @@ Navegar por el portal y verificar:
 ## Referencias
 
 - [Azure Application Insights](https://learn.microsoft.com/es-es/azure/azure-monitor/app/app-insights-overview?tabs=webapps)
-- Power Pages - Administrar la directiva de seguridad de contenido del sitio (https://learn.microsoft.com/es-es/power-pages/security/manage-content-security-policy)
+- [Power Pages - Administrar la directiva de seguridad de contenido del sitio] (https://learn.microsoft.com/es-es/power-pages/security/manage-content-security-policy)
