@@ -60,7 +60,7 @@ LiveEndpoint=https://eastus.livediagnostics.monitor.azure.com/;
 
 ### II. Site Setting (Configuración de Sitio) en Power Pages
 
-El Site Setting `HTTP/Content-Security-Policy` actualmente existe en el portal asi que al modificarlo se debe validar que este continua **activo ** o en su defecto **desactivarlo** y **volverlo a activar**.
+El Site Setting `HTTP/Content-Security-Policy` actualmente existe en el portal asi que al modificarlo se debe validar que este continua **activo** o en su defecto **desactivarlo** y **volverlo a activar**.
 
 - **Configuración CSP: ** Modificar el Site Setting (Configuración de Sitio)
    -  Nombre: `HTTP/Content-Security-Policy`
