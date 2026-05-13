@@ -1,1 +1,47 @@
-Welcome to the .github wiki!
+## Monitoreo con Azure Application Insights
+Configuración de Azure Application Insights en Power Pages incluyendo configuración CSP.
+
+### Requisitos
+- Power Pages
+- Azure Application Insights
+
+---
+
+### Paso a Paso
+
+**I. Crear Application Insights**
+1. Ir a Azure Portal
+2. Crear recurso Application Insights
+3. Copiar Connection String
+
+**II. Power Page: Configurar Site Settings**
+
+| Name | Value |
+| ---- | ----- |
+| ApplicationInsights/Enable | true |
+| ApplicationInsights/ConnectionString | {CONNECTION_STRING} |
+| HTTP/Content-Security-Policy | default-src 'self';  script-src 'self' 'unsafe-inline' https://content.powerapps.com https://*.powerapps.com https://*.powerappsportals.com https://js.monitor.azure.com https://dc.applicationinsights.azure.com https://*.applicationinsights.azure.com;  connect-src 'self' https://dc.applicationinsights.azure.com https://*.applicationinsights.azure.com;  img-src 'self' data: blob: https:;  style-src 'self' 'unsafe-inline' https:;  font-src 'self' data: https:; |
+
+> **Nota:** Sincronizar el sitio de Power Page.
+
+**III. Limpiar Cache (Opcional)**
+
+```text
+https://YOUR_PORTAL/_services/about
+```
+
+> **Nota:** Tambien puede reiniciar el sitio de Power Page.
+
+**IV. Validación**
+
+En la página de Power Page, abrimos la consola e ingresamos lo siguiente:
+
+```javascript
+window.appInsights
+```
+
+Resultado esperado:
+
+```javascript
+{cookie: 'timezoneoffset=300;.... : Object
+```
