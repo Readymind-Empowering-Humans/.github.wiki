@@ -1,5 +1,3 @@
-# Wikis
-
 ## Objetivo
 
 Esta Wiki centraliza conocimiento técnico, buenas prácticas, troubleshooting y documentación operativa del equipo.
