@@ -1,20 +1,19 @@
-## Monitoreo con Azure Application Insights
+# Monitoreo con Azure Application Insights
 Configuración de Azure Application Insights en Power Pages incluyendo configuración CSP.
 
-### Requisitos
+## Requisitos
 - Power Pages
 - Azure Application Insights
 
----
 
-### Paso a Paso
+## Paso a Paso
 
-**I. Crear Application Insights**
+### I. Crear Application Insights
 1. Ir a Azure Portal
 2. Crear recurso Application Insights
 3. Copiar Connection String
 
-**II. Power Page: Modificar Site Settings (Configuración de Sitio)**
+### II. Power Page: Modificar Site Settings (Configuración de Sitio)
 
 | Name | Value |
 | ---- | ----- |
@@ -22,7 +21,7 @@ Configuración de Azure Application Insights en Power Pages incluyendo configura
 
 > **Nota:** Sincronizar el sitio de Power Page.
 
-**III. Power Page: Agregar Content Snippets (Fragmentos de Contenido)**
+### III. Power Page: Agregar Content Snippets (Fragmentos de Contenido)
 
 * Name: Tracking Code
 * Value: Reemplazar {CONNECTION_STRING}
@@ -46,7 +45,7 @@ appInsights.trackPageView();
 </script>
 ```
 
-**IV. Limpiar Cache (Opcional)**
+### IV. Limpiar Cache (Opcional)
 
 ```text
 https://YOUR_PORTAL/_services/about
@@ -54,7 +53,7 @@ https://YOUR_PORTAL/_services/about
 
 > **Nota:** Tambien puede reiniciar el sitio de Power Page.
 
-**V. Validación**
+### V. Validación
 
 En la página de Power Page, abrimos la consola e ingresamos lo siguiente:
 
