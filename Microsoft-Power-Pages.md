@@ -26,7 +26,8 @@ Configuración de Azure Application Insights en Power Pages incluyendo configura
 
 * Name: Tracking Code
 * Value: Reemplazar {CONNECTION_STRING}
-´´´javascript
+
+```javascript
 <script type="text/javascript">
 var appInsights=window.appInsights||function(config){
 function r(config){t[config]=function(){var i=arguments;t.queue.push(function(){t[config].apply(t,i)})}}
@@ -43,8 +44,7 @@ connectionString:"{CONNECTION_STRING}"
 window.appInsights=appInsights;
 appInsights.trackPageView();
 </script>
-´´´
-
+```
 
 **IV. Limpiar Cache (Opcional)**
 
