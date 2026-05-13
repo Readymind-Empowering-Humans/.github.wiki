@@ -64,7 +64,32 @@ El Site Setting `HTTP/Content-Security-Policy` actualmente existe en el portal a
 
 - **Configuración CSP:** Modificar el Site Setting (Configuración de Sitio)
    -  Nombre: `HTTP/Content-Security-Policy`
-   -  Valor: `default-src 'self';  script-src 'self' 'unsafe-inline' https://content.powerapps.com https://*.powerapps.com https://*.powerappsportals.com https://js.monitor.azure.com https://dc.applicationinsights.azure.com https://*.applicationinsights.azure.com;  connect-src 'self' https://dc.applicationinsights.azure.com https://*.applicationinsights.azure.com;  img-src 'self' data: blob: https:;  style-src 'self' 'unsafe-inline' https:;  font-src 'self' data: https:;`
+   -  Valor: 
+```text
+default-src 'self';
+
+script-src 'self' 'unsafe-inline' 'unsafe-eval'
+https://content.powerapps.com
+https://*.powerapps.com
+https://*.powerappsportals.com
+https://js.monitor.azure.com
+https://dc.applicationinsights.azure.com
+https://*.applicationinsights.azure.com;
+
+connect-src 'self'
+https://content.powerapps.com
+https://*.powerapps.com
+https://*.powerappsportals.com
+https://js.monitor.azure.com
+https://dc.applicationinsights.azure.com
+https://*.applicationinsights.azure.com;
+
+img-src 'self' data: blob: https:;
+
+style-src 'self' 'unsafe-inline' https: blob;
+
+font-src 'self' data: https:;
+```
 
 > **Importante:**
 > Sin esta configuración CSP, Power Pages puede bloquear:
